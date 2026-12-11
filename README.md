@@ -27,7 +27,7 @@ local:D:\AI\guada_plugins\guada-plugin-bilibili
 或发布后：
 
 ```
-github:donggua-zen/guada-plugin-bilibili
+github:ai-sherry-dev/guada-plugin-bilibili
 ```
 
 安装并启用后，页面右下角出现悬浮球，点击打开浮窗。

@@ -3,7 +3,7 @@
   "name": "哔哩哔哩",
   "version": "0.1.0",
   "description": "哔哩哔哩浮窗：推荐/热门/排行/搜索/关注 UP/观看历史",
-  "author": "donggua-zen",
+  "author": "ai-sherry-dev",
   "category": "user",
   "main": "index.js",
   "apiVersion": 4,
