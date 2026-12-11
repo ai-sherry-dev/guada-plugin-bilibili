@@ -1,0 +1,6 @@
+/* 占位样式：宿主按 <Component>.css 约定加载。
+ * 浮窗实际样式由组件挂载时自注入，避免全局污染。
+ */
+.gdbili-root {
+  --gdbili-css-contract: 1;
+}
