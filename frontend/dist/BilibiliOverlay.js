@@ -188,7 +188,10 @@
 .gdbili-toggle.on { background: #fb7299; }
 .gdbili-toggle.on::after { left: 12px; }
 .gdbili-player { position: relative; flex: none; width: 100%; background: #000; overflow: hidden; }
-.gdbili-player iframe, .gdbili-player webview { display: block; width: 100%; height: 100%; border: 0; }
+.gdbili-player iframe { display: block; width: 100%; height: 100%; border: 0; }
+/* Electron <webview> 的默认 display 是 flex；改成 block 会让 guest 视口高度退化成 150px，
+ * 播放器只铺满顶部一条、下方留黑。这里必须保持 flex。 */
+.gdbili-player webview { display: flex; width: 100%; height: 100%; border: 0; }
 .gdbili-login { display: flex; flex-direction: column; flex: 1; min-height: 0; }
 .gdbili-login-head { display: flex; align-items: center; justify-content: space-between; padding: 8px 10px; border-bottom: 1px solid var(--gd-color-surface-border, var(--gd-color-border, rgba(127,127,127,.2))); font-weight: 700; }
 .gdbili-login-webview { flex: 1; width: 100%; min-height: 0; border: 0; }

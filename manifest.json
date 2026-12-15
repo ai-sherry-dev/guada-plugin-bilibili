@@ -1,7 +1,7 @@
 {
   "id": "bilibili",
   "name": "哔哩哔哩",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "哔哩哔哩浮窗：推荐/热门/排行/搜索/关注 UP/观看历史",
   "author": "ai-sherry-dev",
   "category": "user",
